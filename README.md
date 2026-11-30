@@ -5,7 +5,7 @@ I am an **Electronics and Communication Engineering** student at **Acharya Insti
 ### Featured Publication
 * **[Hand2Hear: A Wearable Smart Glove for Static Gesture Recognition Using Flex Sensors and Threshold-Based Gesture Classification](https://doi.org)**
   * **Authors:** Nataraju A. B., Aryan Surya, Keerthana K., **Deepak Gowda K.**, Alka Ajesh
-  * **Conference:** *2026 2nd International Conference on Ambient Intelligence, Knowledge Informatics and Industrial Electronics (AIKIIE)* — **IEEE** | [Preprint Version](https://doi.org)
+  * **Conference:** *2026 2nd International Conference on Ambient Intelligence, Knowledge Informatics and Industrial Electronics (AIKIIE)* — **IEEE**
 
 ### Featured Project
 * **[Pothole Detection Using CNN](https://github.com)**
@@ -15,4 +15,4 @@ I am an **Electronics and Communication Engineering** student at **Acharya Insti
 * **ORCID:** [0009-0003-2967-5618](https://orcid.org)
 * **SciProfiles:** [Deepak Gowda K (5841335)](https://sciprofiles.com)
 * **Email:** deepakgowdakuk@gmail.com
-  
+* 
