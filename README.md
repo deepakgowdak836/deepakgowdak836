@@ -3,7 +3,7 @@
 I am an **Electronics and Communication Engineering** student at **Acharya Institute of Technology, Bengaluru, India**, focused on **Embedded Systems**, **Wearable Sensors**, **Computer Vision**, and **Machine Learning**.
 
 ### Featured Publication
-* **[Hand2Hear: A Wearable Smart Glove for Static Gesture Recognition Using Flex Sensors and Threshold-Based Gesture Classification](https://doi.org)**
+* **[Hand2Hear: A Wearable Smart Glove for Static Gesture Recognition Using Flex Sensors and Threshold-Based Gesture Classification](https://doi/10.1109/aikiie69997.2026.11708349.org)**
   * **Authors:** Nataraju A. B., Aryan Surya, Keerthana K., **Deepak Gowda K.**, Alka Ajesh
   * **Conference:** *2026 2nd International Conference on Ambient Intelligence, Knowledge Informatics and Industrial Electronics (AIKIIE)* — **IEEE**
 
@@ -15,4 +15,3 @@ I am an **Electronics and Communication Engineering** student at **Acharya Insti
 * **ORCID:** [0009-0003-2967-5618](https://orcid.org)
 * **SciProfiles:** [Deepak Gowda K (5841335)](https://sciprofiles.com)
 * **Email:** deepakgowdakuk@gmail.com
-* 
