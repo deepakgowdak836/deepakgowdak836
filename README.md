@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Deepak Gowda K 👋
 
-<!--
-**deepakgowdak836/deepakgowdak836** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **Electronics and Communication Engineering** student at **Acharya Institute of Technology, Bengaluru, India**, focused on **Embedded Systems**, **Wearable Sensors**, **Computer Vision**, and **Machine Learning**.
 
-Here are some ideas to get you started:
+### Featured Publication
+* **[Hand2Hear: A Wearable Smart Glove for Static Gesture Recognition Using Flex Sensors and Threshold-Based Gesture Classification](https://doi.org)**
+  * **Authors:** Nataraju A. B., Aryan Surya, Keerthana K., **Deepak Gowda K.**, Alka Ajesh
+  * **Conference:** *2026 2nd International Conference on Ambient Intelligence, Knowledge Informatics and Industrial Electronics (AIKIIE)* — **IEEE** | [Preprint Version](https://doi.org)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Project
+* **[Pothole Detection Using CNN](https://github.com)**
+  * A deep learning computer vision system built with Python and Convolutional Neural Networks (CNN) to automatically detect road potholes for road safety.
+
+### Academic & Researcher Links
+* **ORCID:** [0009-0003-2967-5618](https://orcid.org)
+* **SciProfiles:** [Deepak Gowda K (5841335)](https://sciprofiles.com)
+* **Email:** deepakgowdakuk@gmail.com
+  
