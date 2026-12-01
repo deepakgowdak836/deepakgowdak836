@@ -10,7 +10,7 @@ I am an **Electronics and Communication Engineering** student at **Acharya Insti
 ### Featured Projects
 * **[Hand2Hear: Sign Language Translator](https://github.com/deepakgowdak836/Hand2Hear-Sign-Language-Translator)**
   * A Raspberry Pi 5 wearable assistive communication device that translates 25 static hand poses into spoken sentences using flex sensors (MCP3008), Random Forest/ANN classifiers, YOLO camera detection, and eSpeak TTS.
-* **[Pothole Detection Using CNN]((https://github.com/deepakgowdak836/pothole-detection-using-CNN))**
+* **[Pothole Detection Using CNN](https://github.com/deepakgowdak836/pothole-detection-using-CNN)**
   * A deep learning computer vision system built with Python and Convolutional Neural Networks (CNN) to automatically detect road potholes for road safety.
 
 ### Academic & Researcher Links
