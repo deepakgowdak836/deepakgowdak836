@@ -15,5 +15,5 @@ I am an **Electronics and Communication Engineering** student at **Acharya Insti
 
 ### Academic & Researcher Links
 * **ORCID:** [0009-0003-2967-5618](https://orcid.org)
-* **SciProfiles:** [Deepak Gowda K (5841335)](https://sciprofiles.com)
+* **SciProfiles:** [[Deepak Gowda K (5841335)](https://sciprofiles.com)](https://sciprofiles.com/profile/5841335)
 * **Email:** deepakgowdakuk@gmail.com
